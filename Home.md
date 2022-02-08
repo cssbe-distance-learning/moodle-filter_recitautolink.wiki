@@ -26,4 +26,9 @@ Represents the separator character used in the filter. If the character is `/`, 
 After installing this plugin, it is necessary to place it before the default Activity linking filter.
 
 ## Link to the activity
+[[https://github.com/SN-RECIT-formation-a-distance/moodle-filter_recitautolink/blob/master/docs/filtre2.jpg|alt=Link to the activity]]
 The attached example shows the display of a link to an activity. The left side shows the learner's screen. On the right-hand side, we see the integration code in the editor. The i/ parameter displays the activity icon, the c/ parameter displays the hook and the exact name of the activity title displays the link to the activity.
+
+## Generation of the student's avatar or name
+[[https://github.com/SN-RECIT-formation-a-distance/moodle-filter_recitautolink/blob/master/docs/filtre1.jpg|alt=Link to the activity]]
+The attached example shows the display of the student's name on a page. The left side shows the learner's screen. On the right side, we see the embedding code in the editor. The `[[d/user.firstname]]` parameter causes the student's first name to be displayed. The information is taken from the database.
